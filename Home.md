@@ -1,1 +1,1 @@
-Welcome to the Introduction wiki!
+[Read Me First](https://github.com/Musicoin/Introduction/wiki)
