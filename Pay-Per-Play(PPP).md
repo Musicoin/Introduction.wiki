@@ -1,1 +1,3 @@
-Pay-Per-Play(PPP) is the backbone of Musicoin and Music Economy(Musiconomy). 
+Pay-Per-Play(PPP) is the backbone of Musicoin and Music Economy(Musiconomy). As a social consensus, PPP enables a close circuit between the pair of music sharing and consumption. The design is based on [Sharism Philosophy](https://en.wikipedia.org/wiki/Sharism). With PPP, musicians can publish their musical works with a smart contract, which will be triggered by any request of consumption and complete a payment to musician based on the terms. PPP regulates how musical works are licensed and paid to creators, and eventually scale up to be a music economy(aka Musical Economy). 
+
+Backed by PPP, Musicoin will be a valuable currency bonded with music consumption. So the value of Musicoin will be assured and stabilized by demands. Since the default PPP payment is one coin per playback, the coin price will prone to be 0.01USD/coin(in today's music stream price in music industry). 
