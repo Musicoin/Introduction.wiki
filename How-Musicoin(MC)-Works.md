@@ -1,9 +1,9 @@
 
-Musicoin system is designed to support music creation, publication and consumption as a whole cycle. The system uses a special algorithm to generate a currency called Musicoin, also there's another algorithm to support automatic contracts based on which enables creator and consumers to exchange value. With a special currency, a solid contract system, creators and consumers can all enjoy large scale of transactions to become a new music economy. 
+Musicoin system is designed to support music creation, publication and consumption as a whole cycle. The system uses a special algorithm to generate a currency called Musicoin(MC), also there's another algorithm to support automatic contracts based on which enables creators and consumers to exchange value. With the special currency, a solid contract system, a large scale of transactions around music becomes possible. 
 
 ## The Currency
 
-Musicoin the currency is not issued by anyone but a network of computers. It's a proved concept by the success of Bitcoin. By running a complex computer algorithm, all the computer in the network will collaborate to generate a currency which can't be faked, can't be "[Double Spending](http://www.investopedia.com/terms/d/doublespending.asp)", can't by manipulated by human. So even there's no central bank, Musicoin can be seen as secure and trustworthy.   
+Musicoin the currency(MC) is not issued by anyone but a network of computers. It's a proved concept by the success of Bitcoin. By running a complex computer algorithm, all the computer in the network will collaborate to generate a currency which can't be faked, can't be "[Double Spending](http://www.investopedia.com/terms/d/doublespending.asp)", can't by manipulated by human. So even there's no central bank, Musicoin can be seen as secure and trustworthy.   
 
 ## Smart Contracts
 With the trust-able currency, smart contact can be possible to run upon automatically. We designed a series of contract templates that can be chosen by creators. The first and maybe most important one is called Pay-Per-Play(PPP) contract. PPP automate the unit consumption of music,one there's a playback, there's a transaction to pay through the contract to creator. Keep in mind, every transaction will be put onto the network, and no one can tamper it again. 
