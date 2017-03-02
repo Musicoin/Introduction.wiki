@@ -1,1 +1,0 @@
-[Read Me First](https://github.com/Musicoin/Introduction/blob/master/README.md)
