@@ -1,4 +1,3 @@
-# How Musicoin(MC) Works 
 
 Musicoin system is designed to support music creation, publication and consumption as a whole cycle. The system uses a special algorithm to generate a currency called Musicoin, also there's another algorithm to support automatic contracts based on which enables creator and consumers to exchange value. With a special currency, a solid contract system, creators and consumers can all enjoy large scale of transactions to become a new music economy. 
 
