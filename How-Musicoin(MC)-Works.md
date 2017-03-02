@@ -2,10 +2,12 @@ Musicoin system is designed to support music creation, publication and consumpti
 
 ## The Currency
 Musicoin the currency(MC) is not issued by anyone but a network of computers. It’s a proved concept by the success of Bitcoin. By running a complex computer algorithm, all the computer in the network will collaborate to generate a currency which can’t be faked, can’t be “Double Spending”, can’t by manipulated by human. So even there’s no central bank, Musicoin can be seen as secure and trustworthy.
-Smart Contracts
+(illustration here)
+
+## Smart Contracts
 
 With the trust-able currency, smart contact can be possible to run upon automatically. We designed a series of contract templates that can be chosen by creators. The first and maybe most important one is called Pay-Per-Play(PPP) contract. PPP automate the unit consumption of music,one there’s a playback, there’s a transaction to pay through the contract to creator. Keep in mind, every transaction will be put onto the network, and no one can tamper it again.
-
+(illustration here)
 Some other smart contracts will be added later to the system, to enable creators control their license with more flexibility.
 
 ## Musiconomy
